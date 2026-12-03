@@ -1,0 +1,8 @@
+{
+  "editorial-kuning": {"latar": "#f4f1ea", "teks": "#0d0d0d", "aksen": "#ffd400", "aksen2": "#ff4d2e", "redup": "#6b6b6b"},
+  "malam-neon":       {"latar": "#0b0f1a", "teks": "#f5f7ff", "aksen": "#38f2c9", "aksen2": "#ff4fa3", "redup": "#8a93b2"},
+  "hijau-segar":      {"latar": "#effaf1", "teks": "#10281a", "aksen": "#2ecc71", "aksen2": "#ff9f1c", "redup": "#5f7a69"},
+  "biru-korporat":    {"latar": "#f3f7fd", "teks": "#0a1f44", "aksen": "#2f6bff", "aksen2": "#ffb800", "redup": "#667799"},
+  "merah-berani":     {"latar": "#fff5f2", "teks": "#1a0a08", "aksen": "#ff3b30", "aksen2": "#111111", "redup": "#7a5f5a"},
+  "monokrom":         {"latar": "#ffffff", "teks": "#000000", "aksen": "#000000", "aksen2": "#8c8c8c", "redup": "#6e6e6e"}
+}

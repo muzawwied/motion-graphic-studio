@@ -1,0 +1,5 @@
+frames/
+cek/
+*.mp4
+*.tmp
+__pycache__/
